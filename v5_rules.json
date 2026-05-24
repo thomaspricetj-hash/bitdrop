@@ -1,0 +1,13 @@
+{
+  "version": 5,
+  "patterns": [
+    { "pattern": "00000000", "tag": "Z0" },
+    { "pattern": "FFFFFFFF", "tag": "Z1" },
+    { "pattern": "FF00FF00", "tag": "Z2" }
+  ],
+  "tags": {
+    "Z0": 240,
+    "Z1": 241,
+    "Z2": 242
+  }
+}

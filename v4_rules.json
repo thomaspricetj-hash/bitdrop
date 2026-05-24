@@ -1,0 +1,11 @@
+{
+  "version": 4,
+  "patterns": [
+    { "pattern": "0000", "tag": "A" },
+    { "pattern": "FFFF", "tag": "B" }
+  ],
+  "tags": {
+    "A": 250,
+    "B": 251
+  }
+}
